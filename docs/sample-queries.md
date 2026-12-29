@@ -68,4 +68,16 @@ Baseline outputs captured from the local `POST /ask` API against the original Ni
 
 In a temporary copy of the local index, a Drive fixture adapter supplied the ZIP's replacement refund PDF under the same file ID, exposed the security SOP under its new name, and omitted the Leave Policy. The sync rebuilt the index with one new embedding. The refund answer changed from 14 days to 10 days and still cited `Refund_Policy.pdf`. The renamed SOP appeared in index metadata and the deleted Leave Policy did not.
 
-The live Drive folder still contains the original files. Follow the assignment's Drive instructions to repeat this check against Google Drive itself.
+### Live Google Drive verification
+
+After applying all three ZIP changes to the Drive folder, we ran the sync and
+question handlers from the Mac terminal using the authorized Drive connector.
+
+| Check | Live result |
+|---|---|
+| Updated refund PDF | `Policies/Refund_Policy.pdf` saved under the original Drive file ID |
+| Renamed SOP | `SOPs/SOP-SEC-014.txt` saved |
+| Trashed Leave Policy | `HR/Leave_Policy` removed from the local snapshot |
+| Refund question | 10 days from delivery, cited as `Refund_Policy.pdf` |
+
+The baseline examples above were recorded before the Drive changes.
