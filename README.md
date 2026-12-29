@@ -5,6 +5,14 @@ questions about company documents. It connects to one Drive folder with OAuth,
 indexes the supported documents locally, and returns short answers with source
 filenames. All model inference runs on the local machine.
 
+## Demo video
+
+The 18-second silent Terminal recording shows a live Drive re-sync and the
+current refund answer of 10 days from delivery, citing `Refund_Policy.pdf`.
+
+[View the recording in this repository](demo/Nimbus-Terminal-Demo.mp4) or
+[download it from release v1.0.0](https://github.com/Hell-maker07/nimbus-rag/releases/download/v1.0.0/Nimbus-Terminal-Demo.mp4).
+
 ## Setup
 
 Install Python 3.11 or newer, Ollama for obtaining the model files, and
